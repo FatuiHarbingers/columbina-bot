@@ -480,12 +480,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/decorators@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "@sapphire/decorators@npm:6.0.1"
-  dependencies:
-    tslib: ^2.5.0
-  checksum: 348891a24f572eba80e805c30fb517987bf8cdf13318e2f1b0584f61e6fe10027593c0123fe5eff37a815d3a9fefab26c926b73c29a6b672faf9f074ef6b4044
+"@sapphire/decorators@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "@sapphire/decorators@npm:7.0.0"
+  peerDependencies:
+    "@sapphire/framework": "*"
+    discord.js: "*"
+    lodash: "*"
+  checksum: aa704714ef2bef9db5fd56122c46bb4a68bba747a335114879201c3f991533822256cce45e4f7d729355b2246efa327ba6a8a0d6a1a70267a0e2dc59ba1127f7
   languageName: node
   linkType: hard
 
@@ -3837,7 +3839,7 @@ __metadata:
     "@commitlint/config-conventional": ^17.0.3
     "@discordjs/rest": ^1.7.1
     "@prisma/client": ^4.13.0
-    "@sapphire/decorators": ^6.0.1
+    "@sapphire/decorators": ^7.0.0
     "@sapphire/framework": 4.4.3
     "@sapphire/pieces": ^3.6.3
     "@sapphire/plugin-i18next": ^5.0.3
